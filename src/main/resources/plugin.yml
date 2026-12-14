@@ -1,0 +1,8 @@
+name: CustomFoods
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  food:
+    description: List all custom foods or get one.
+    usage: /food [id] [amount]
